@@ -1,6 +1,26 @@
-@OutboxWithCosmosDb.OrderApi_HostAddress = http://localhost:5256
+@baseUrl = http://localhost:5256
+# @baseUrl = http://localhost:5080
 
-GET {{OutboxWithCosmosDb.OrderApi_HostAddress}}/weatherforecast/
-Accept: application/json
+### Create an order — triggers the atomic TransactionalBatch write
+# (Order doc + OutboxEvent doc, same partition key, one request unit)
+POST {{baseUrl}}/orders
+Content-Type: application/json
 
-###
+{
+  "customerId": "cust-10432",
+  "items": [
+    { "sku": "SKU-WIRELESS-MOUSE", "quantity": 2, "unitPrice": 24.99 },
+    { "sku": "SKU-USB-C-HUB", "quantity": 1, "unitPrice": 39.50 }
+  ]
+}
+
+### Create a second order — good for showing multiple change feed events in one take
+POST {{baseUrl}}/orders
+Content-Type: application/json
+
+{
+  "customerId": "cust-88291",
+  "items": [
+    { "sku": "SKU-MECH-KEYBOARD", "quantity": 1, "unitPrice": 129.00 }
+  ]
+}

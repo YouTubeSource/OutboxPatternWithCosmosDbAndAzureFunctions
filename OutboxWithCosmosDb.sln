@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OutboxWithCosmosDb.Relay", "OutboxWithCosmosDb.Relay\OutboxWithCosmosDb.Relay.csproj", "{D8066D39-E8B4-43B1-8DA4-2FC93A6D9C1A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OutboxWithCosmosDb.OrderApi", "OutboxWithCosmosDb.OrderApi\OutboxWithCosmosDb.OrderApi.csproj", "{CDBB21EE-616C-4CD9-AA3E-B1D2CB1B4512}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{D8066D39-E8B4-43B1-8DA4-2FC93A6D9C1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D8066D39-E8B4-43B1-8DA4-2FC93A6D9C1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D8066D39-E8B4-43B1-8DA4-2FC93A6D9C1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDBB21EE-616C-4CD9-AA3E-B1D2CB1B4512}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDBB21EE-616C-4CD9-AA3E-B1D2CB1B4512}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDBB21EE-616C-4CD9-AA3E-B1D2CB1B4512}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDBB21EE-616C-4CD9-AA3E-B1D2CB1B4512}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
